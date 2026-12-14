@@ -1,8 +1,10 @@
 /* This is where the styling for the webpage is coding */
+/* body is referring the entire webpage */
 body {
   background-color: lightblue;
 }
 
+/* h1 links to the html file and styles whats inside <h1> tag */
 h1 {
   color: navy;
   margin-left: 20px;
